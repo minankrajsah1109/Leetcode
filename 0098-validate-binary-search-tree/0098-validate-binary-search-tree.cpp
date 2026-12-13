@@ -11,18 +11,19 @@
  */
 class Solution {
 public:
-    long long maxTree(TreeNode* root){
-        if(root == NULL) return LLONG_MIN;
-        return max((long long)root->val, max(maxTree(root->left),maxTree(root->right)));
-    }
-    long long minTree(TreeNode* root){
-        if(root == NULL) return LLONG_MAX;
-        return min((long long)root->val, min(minTree(root->left), minTree(root->right)));
+    void inorder(TreeNode* root, vector<int>& ans){
+        if(root == NULL) return; // base case
+        inorder(root->left , ans); // left
+        ans.push_back(root->val);  // root
+        inorder(root->right, ans);  // right
+
     }
     bool isValidBST(TreeNode* root) {
-        if(root == NULL) return true;
-        else if((long long)root->val <= maxTree(root->left)) return false;
-        else if((long long)root->val >= minTree(root->right)) return false;
-        return isValidBST(root->left) &&  isValidBST(root->right);
+        vector<int> ans;
+        inorder(root, ans);
+        for(int i = 1; i < ans.size(); i++){
+            if(ans[i] <= ans[i-1]) return false;
+        }
+        return true;
     }
 };
