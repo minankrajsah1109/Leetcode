@@ -1,6 +1,6 @@
 class Solution {
 public:
-    //Approach-2 (Using BFS)
+    //Approach-1 (Using DFS)
     //T.C : O(m*n)
     //S.C : O(1)
 
