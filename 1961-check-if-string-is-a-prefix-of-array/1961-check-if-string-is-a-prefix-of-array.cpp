@@ -9,6 +9,7 @@ public:
 
             if(check == s) return true;
             
+            if(check.length() >= s.length()) return false;
         }
         return false;
     }
