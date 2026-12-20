@@ -33,6 +33,7 @@
 | [2301-match-substring-after-replacement](https://github.com/minankrajsah1109/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/minankrajsah1109/Leetcode/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/minankrajsah1109/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/minankrajsah1109/Leetcode/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2747-count-zero-request-servers](https://github.com/minankrajsah1109/Leetcode/tree/master/2747-count-zero-request-servers) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/minankrajsah1109/Leetcode/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/minankrajsah1109/Leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -105,6 +106,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/minankrajsah1109/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/minankrajsah1109/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/minankrajsah1109/Leetcode/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/minankrajsah1109/Leetcode/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2747-count-zero-request-servers](https://github.com/minankrajsah1109/Leetcode/tree/master/2747-count-zero-request-servers) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/minankrajsah1109/Leetcode/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/minankrajsah1109/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -315,6 +317,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/minankrajsah1109/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/minankrajsah1109/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/minankrajsah1109/Leetcode/tree/master/2409-count-days-spent-together) |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/minankrajsah1109/Leetcode/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/minankrajsah1109/Leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/minankrajsah1109/Leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/minankrajsah1109/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -395,6 +398,7 @@
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/minankrajsah1109/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/minankrajsah1109/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/minankrajsah1109/Leetcode/tree/master/2295-replace-elements-in-an-array) |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/minankrajsah1109/Leetcode/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3360-stone-removal-game](https://github.com/minankrajsah1109/Leetcode/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/minankrajsah1109/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Graph Theory
