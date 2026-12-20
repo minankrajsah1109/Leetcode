@@ -31,6 +31,7 @@
 | [2256-minimum-average-difference](https://github.com/minankrajsah1109/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/minankrajsah1109/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/minankrajsah1109/Leetcode/tree/master/2301-match-substring-after-replacement) |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/minankrajsah1109/Leetcode/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/minankrajsah1109/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/minankrajsah1109/Leetcode/tree/master/2747-count-zero-request-servers) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/minankrajsah1109/Leetcode/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -103,6 +104,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/minankrajsah1109/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [2295-replace-elements-in-an-array](https://github.com/minankrajsah1109/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/minankrajsah1109/Leetcode/tree/master/2301-match-substring-after-replacement) |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/minankrajsah1109/Leetcode/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2747-count-zero-request-servers](https://github.com/minankrajsah1109/Leetcode/tree/master/2747-count-zero-request-servers) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/minankrajsah1109/Leetcode/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/minankrajsah1109/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -166,6 +168,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/minankrajsah1109/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/minankrajsah1109/Leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2409-count-days-spent-together](https://github.com/minankrajsah1109/Leetcode/tree/master/2409-count-days-spent-together) |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/minankrajsah1109/Leetcode/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [3360-stone-removal-game](https://github.com/minankrajsah1109/Leetcode/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/minankrajsah1109/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/minankrajsah1109/Leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -446,6 +449,7 @@
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/minankrajsah1109/Leetcode/tree/master/1267-count-servers-that-communicate) |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/minankrajsah1109/Leetcode/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 ## Ordered Set
 |  |
 | ------- |
