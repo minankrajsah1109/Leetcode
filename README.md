@@ -14,6 +14,7 @@
 | [0950-reveal-cards-in-increasing-order](https://github.com/minankrajsah1109/Leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/minankrajsah1109/Leetcode/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1202-smallest-string-with-swaps](https://github.com/minankrajsah1109/Leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [1207-unique-number-of-occurrences](https://github.com/minankrajsah1109/Leetcode/tree/master/1207-unique-number-of-occurrences) |
 | [1254-number-of-closed-islands](https://github.com/minankrajsah1109/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/minankrajsah1109/Leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/minankrajsah1109/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -106,6 +107,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/minankrajsah1109/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0242-valid-anagram](https://github.com/minankrajsah1109/Leetcode/tree/master/0242-valid-anagram) |
 | [1202-smallest-string-with-swaps](https://github.com/minankrajsah1109/Leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [1207-unique-number-of-occurrences](https://github.com/minankrajsah1109/Leetcode/tree/master/1207-unique-number-of-occurrences) |
 | [1357-apply-discount-every-n-orders](https://github.com/minankrajsah1109/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [2295-replace-elements-in-an-array](https://github.com/minankrajsah1109/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/minankrajsah1109/Leetcode/tree/master/2301-match-substring-after-replacement) |
