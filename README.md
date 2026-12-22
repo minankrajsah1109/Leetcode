@@ -24,6 +24,7 @@
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/minankrajsah1109/Leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/minankrajsah1109/Leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/minankrajsah1109/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [1814-count-nice-pairs-in-an-array](https://github.com/minankrajsah1109/Leetcode/tree/master/1814-count-nice-pairs-in-an-array) |
 | [1882-process-tasks-using-servers](https://github.com/minankrajsah1109/Leetcode/tree/master/1882-process-tasks-using-servers) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/minankrajsah1109/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/minankrajsah1109/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
@@ -110,6 +111,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/minankrajsah1109/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1207-unique-number-of-occurrences](https://github.com/minankrajsah1109/Leetcode/tree/master/1207-unique-number-of-occurrences) |
 | [1357-apply-discount-every-n-orders](https://github.com/minankrajsah1109/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
+| [1814-count-nice-pairs-in-an-array](https://github.com/minankrajsah1109/Leetcode/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/minankrajsah1109/Leetcode/tree/master/2094-finding-3-digit-even-numbers) |
 | [2295-replace-elements-in-an-array](https://github.com/minankrajsah1109/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/minankrajsah1109/Leetcode/tree/master/2301-match-substring-after-replacement) |
@@ -182,6 +184,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/minankrajsah1109/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/minankrajsah1109/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/minankrajsah1109/Leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1814-count-nice-pairs-in-an-array](https://github.com/minankrajsah1109/Leetcode/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2409-count-days-spent-together](https://github.com/minankrajsah1109/Leetcode/tree/master/2409-count-days-spent-together) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/minankrajsah1109/Leetcode/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [3360-stone-removal-game](https://github.com/minankrajsah1109/Leetcode/tree/master/3360-stone-removal-game) |
@@ -472,6 +475,7 @@
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/minankrajsah1109/Leetcode/tree/master/1267-count-servers-that-communicate) |
+| [1814-count-nice-pairs-in-an-array](https://github.com/minankrajsah1109/Leetcode/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/minankrajsah1109/Leetcode/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/minankrajsah1109/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Ordered Set
