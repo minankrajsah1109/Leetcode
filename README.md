@@ -29,6 +29,7 @@
 | [1992-find-all-groups-of-farmland](https://github.com/minankrajsah1109/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/minankrajsah1109/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/minankrajsah1109/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2094-finding-3-digit-even-numbers](https://github.com/minankrajsah1109/Leetcode/tree/master/2094-finding-3-digit-even-numbers) |
 | [2097-valid-arrangement-of-pairs](https://github.com/minankrajsah1109/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2104-sum-of-subarray-ranges](https://github.com/minankrajsah1109/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/minankrajsah1109/Leetcode/tree/master/2256-minimum-average-difference) |
@@ -109,6 +110,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/minankrajsah1109/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1207-unique-number-of-occurrences](https://github.com/minankrajsah1109/Leetcode/tree/master/1207-unique-number-of-occurrences) |
 | [1357-apply-discount-every-n-orders](https://github.com/minankrajsah1109/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
+| [2094-finding-3-digit-even-numbers](https://github.com/minankrajsah1109/Leetcode/tree/master/2094-finding-3-digit-even-numbers) |
 | [2295-replace-elements-in-an-array](https://github.com/minankrajsah1109/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/minankrajsah1109/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/minankrajsah1109/Leetcode/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
@@ -140,6 +142,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/minankrajsah1109/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/minankrajsah1109/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/minankrajsah1109/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2094-finding-3-digit-even-numbers](https://github.com/minankrajsah1109/Leetcode/tree/master/2094-finding-3-digit-even-numbers) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/minankrajsah1109/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/minankrajsah1109/Leetcode/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/minankrajsah1109/Leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -312,6 +315,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [2094-finding-3-digit-even-numbers](https://github.com/minankrajsah1109/Leetcode/tree/master/2094-finding-3-digit-even-numbers) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/minankrajsah1109/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/minankrajsah1109/Leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/minankrajsah1109/Leetcode/tree/master/3886-sum-of-sortable-integers) |
@@ -553,4 +557,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/minankrajsah1109/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Recursion
+|  |
+| ------- |
+| [2094-finding-3-digit-even-numbers](https://github.com/minankrajsah1109/Leetcode/tree/master/2094-finding-3-digit-even-numbers) |
 <!---LeetCode Topics End-->
