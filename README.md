@@ -179,6 +179,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/minankrajsah1109/Leetcode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/minankrajsah1109/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/minankrajsah1109/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/minankrajsah1109/Leetcode/tree/master/1201-ugly-number-iii) |
@@ -568,4 +569,8 @@
 |  |
 | ------- |
 | [2094-finding-3-digit-even-numbers](https://github.com/minankrajsah1109/Leetcode/tree/master/2094-finding-3-digit-even-numbers) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/minankrajsah1109/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
