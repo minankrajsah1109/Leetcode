@@ -107,6 +107,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/minankrajsah1109/Leetcode/tree/master/0001-two-sum) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/minankrajsah1109/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0138-copy-list-with-random-pointer](https://github.com/minankrajsah1109/Leetcode/tree/master/0138-copy-list-with-random-pointer) |
 | [0242-valid-anagram](https://github.com/minankrajsah1109/Leetcode/tree/master/0242-valid-anagram) |
 | [1202-smallest-string-with-swaps](https://github.com/minankrajsah1109/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1207-unique-number-of-occurrences](https://github.com/minankrajsah1109/Leetcode/tree/master/1207-unique-number-of-occurrences) |
@@ -414,6 +415,7 @@
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/minankrajsah1109/Leetcode/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0138-copy-list-with-random-pointer](https://github.com/minankrajsah1109/Leetcode/tree/master/0138-copy-list-with-random-pointer) |
 | [0622-design-circular-queue](https://github.com/minankrajsah1109/Leetcode/tree/master/0622-design-circular-queue) |
 ## Simulation
 |  |
