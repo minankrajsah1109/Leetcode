@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/minankrajsah1109/Leetcode/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/minankrajsah1109/Leetcode/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/minankrajsah1109/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/minankrajsah1109/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0239-sliding-window-maximum](https://github.com/minankrajsah1109/Leetcode/tree/master/0239-sliding-window-maximum) |
@@ -108,6 +109,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/minankrajsah1109/Leetcode/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/minankrajsah1109/Leetcode/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/minankrajsah1109/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0138-copy-list-with-random-pointer](https://github.com/minankrajsah1109/Leetcode/tree/master/0138-copy-list-with-random-pointer) |
 | [0242-valid-anagram](https://github.com/minankrajsah1109/Leetcode/tree/master/0242-valid-anagram) |
@@ -145,6 +147,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/minankrajsah1109/Leetcode/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/minankrajsah1109/Leetcode/tree/master/0242-valid-anagram) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/minankrajsah1109/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/minankrajsah1109/Leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
@@ -339,6 +342,7 @@
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/minankrajsah1109/Leetcode/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/minankrajsah1109/Leetcode/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/minankrajsah1109/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0649-dota2-senate](https://github.com/minankrajsah1109/Leetcode/tree/master/0649-dota2-senate) |
