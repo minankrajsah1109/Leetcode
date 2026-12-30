@@ -2,17 +2,16 @@ class Solution {
 public:
     string kthDistinct(vector<string>& arr, int k) {
         unordered_map<string, int> mp;
-        for(auto s : arr){
-            mp[s]++;
+        for(int i = 0; i < arr.size(); i++){
+            mp[arr[i]]++;
         }
 
         int count = 0;
-        for(auto it : arr){
-            if(mp[it] == 1){
-                count++;
-            }
+        for(int i = 0; i < arr.size(); i++){
+            if(mp[arr[i]] == 1) count++;
+
             if(count == k){
-                return it;
+                return arr[i];
             }
         }
         return "";
