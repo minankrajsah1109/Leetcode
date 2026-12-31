@@ -4,7 +4,7 @@ public:
         
         unordered_map<int, int> degree;
 
-        for(auto vec : edges){
+        for(auto &vec : edges){
             int u = vec[0];
             int v = vec[1];
 
@@ -12,7 +12,7 @@ public:
             degree[v]++;
         }
 
-        for(auto it : degree){
+        for(auto &it : degree){
             if(it.second == edges.size()){
                 return it.first;   // star graph center node
             }
