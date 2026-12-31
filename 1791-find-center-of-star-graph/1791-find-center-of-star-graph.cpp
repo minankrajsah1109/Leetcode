@@ -1,23 +1,12 @@
 class Solution {
 public:
     int findCenter(vector<vector<int>>& edges) {
-        
-        unordered_map<int, int> degree;
+        vector<int> first = edges[0];  // {a, b}
+        vector<int> second = edges[1]; // {c, a}
 
-        for(auto &vec : edges){
-            int u = vec[0];
-            int v = vec[1];
-
-            degree[u]++;
-            degree[v]++;
+        if(first[0] == second[0] || first[0] == second[1]){
+            return first[0];
         }
-
-        for(auto &it : degree){
-            if(it.second == edges.size()){
-                return it.first;   // star graph center node
-            }
-        }
-
-        return -1;
+        return first[1];
     }
 };
