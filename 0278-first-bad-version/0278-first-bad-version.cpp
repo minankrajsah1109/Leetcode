@@ -8,7 +8,7 @@ public:
         int result = -1;
 
         while(l <= h){
-            int mid = l + (h-l)/2;
+            int mid = l + ((h-l)/2);
             if(isBadVersion(mid) == true){
                 result = mid;
                 h = mid-1;
