@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/minankrajsah1109/Leetcode/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/minankrajsah1109/Leetcode/tree/master/0049-group-anagrams) |
+| [0053-maximum-subarray](https://github.com/minankrajsah1109/Leetcode/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/minankrajsah1109/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/minankrajsah1109/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/minankrajsah1109/Leetcode/tree/master/0169-majority-element) |
@@ -225,6 +226,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/minankrajsah1109/Leetcode/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/minankrajsah1109/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/minankrajsah1109/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/minankrajsah1109/Leetcode/tree/master/0169-majority-element) |
@@ -234,6 +236,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/minankrajsah1109/Leetcode/tree/master/0053-maximum-subarray) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/minankrajsah1109/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/minankrajsah1109/Leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/minankrajsah1109/Leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
