@@ -288,6 +288,7 @@
 | [0098-validate-binary-search-tree](https://github.com/minankrajsah1109/Leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/minankrajsah1109/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/minankrajsah1109/Leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0278-first-bad-version](https://github.com/minankrajsah1109/Leetcode/tree/master/0278-first-bad-version) |
 | [0450-delete-node-in-a-bst](https://github.com/minankrajsah1109/Leetcode/tree/master/0450-delete-node-in-a-bst) |
 | [0669-trim-a-binary-search-tree](https://github.com/minankrajsah1109/Leetcode/tree/master/0669-trim-a-binary-search-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/minankrajsah1109/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
@@ -621,4 +622,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/minankrajsah1109/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/minankrajsah1109/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
