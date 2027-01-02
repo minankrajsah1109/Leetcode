@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/minankrajsah1109/Leetcode/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/minankrajsah1109/Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/minankrajsah1109/Leetcode/tree/master/0053-maximum-subarray) |
+| [0075-sort-colors](https://github.com/minankrajsah1109/Leetcode/tree/master/0075-sort-colors) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/minankrajsah1109/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/minankrajsah1109/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/minankrajsah1109/Leetcode/tree/master/0169-majority-element) |
@@ -162,6 +163,7 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/minankrajsah1109/Leetcode/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/minankrajsah1109/Leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/minankrajsah1109/Leetcode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/minankrajsah1109/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/minankrajsah1109/Leetcode/tree/master/0229-majority-element-ii) |
@@ -504,6 +506,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/minankrajsah1109/Leetcode/tree/master/0075-sort-colors) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/minankrajsah1109/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/minankrajsah1109/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/minankrajsah1109/Leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -651,4 +654,12 @@
 | ------- |
 | [0169-majority-element](https://github.com/minankrajsah1109/Leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/minankrajsah1109/Leetcode/tree/master/0229-majority-element-ii) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/minankrajsah1109/Leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/minankrajsah1109/Leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
