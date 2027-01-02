@@ -32,6 +32,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/minankrajsah1109/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/minankrajsah1109/Leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/minankrajsah1109/Leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/minankrajsah1109/Leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/minankrajsah1109/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/minankrajsah1109/Leetcode/tree/master/1814-count-nice-pairs-in-an-array) |
 | [1882-process-tasks-using-servers](https://github.com/minankrajsah1109/Leetcode/tree/master/1882-process-tasks-using-servers) |
@@ -133,6 +134,7 @@
 | [1207-unique-number-of-occurrences](https://github.com/minankrajsah1109/Leetcode/tree/master/1207-unique-number-of-occurrences) |
 | [1357-apply-discount-every-n-orders](https://github.com/minankrajsah1109/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/minankrajsah1109/Leetcode/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/minankrajsah1109/Leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1657-determine-if-two-strings-are-close](https://github.com/minankrajsah1109/Leetcode/tree/master/1657-determine-if-two-strings-are-close) |
 | [1796-second-largest-digit-in-a-string](https://github.com/minankrajsah1109/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/minankrajsah1109/Leetcode/tree/master/1814-count-nice-pairs-in-an-array) |
@@ -177,6 +179,7 @@
 | [0950-reveal-cards-in-increasing-order](https://github.com/minankrajsah1109/Leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1202-smallest-string-with-swaps](https://github.com/minankrajsah1109/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/minankrajsah1109/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/minankrajsah1109/Leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1657-determine-if-two-strings-are-close](https://github.com/minankrajsah1109/Leetcode/tree/master/1657-determine-if-two-strings-are-close) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/minankrajsah1109/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/minankrajsah1109/Leetcode/tree/master/2094-finding-3-digit-even-numbers) |
